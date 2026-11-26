@@ -1,0 +1,15 @@
+name = "oeis_a189409"
+defaultTargets = ["OeisA189409"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+# The statement is imported verbatim from google-deepmind/formal-conjectures at this commit.
+[[require]]
+name = "formal_conjectures"
+git = "https://github.com/google-deepmind/formal-conjectures"
+rev = "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+
+[[lean_lib]]
+name = "OeisA189409"
