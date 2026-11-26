@@ -38,6 +38,16 @@ Lean kernel alone, with no `sorry` and no `native_decide`.
 - For n ≤ 1000 and primes q < 2·10⁷, (q, n) = (29, 9) is the only case of q² | a(n).
 - The second question in the OEIS entry (infinitely many primes in the sequence) is untouched.
 
-Found on 2026-11-26 during a computational screen of the open OEIS conjectures in
-formal-conjectures. The counterexample and this Lean proof were produced with AI assistance
-(Claude) and verified by independent programs and by Lean.
+## Prior work
+
+This counterexample is not new. It was first found, and proved in Lean, by the OEIS Open benchmark:
+T. Adamczewski, *OEIS Open: How many conjectures can language models turn into theorems?*,
+[arXiv:2608.11941](https://arxiv.org/abs/2608.11941) (August 2026), with results at
+[epoch-research/LeanOpenProblems-results](https://github.com/epoch-research/LeanOpenProblems-results)
+(runs `*/oeis_a189409_conjectures`). Credit for the result belongs there.
+
+I came across it independently on 2026-11-26 in a computational screen, before finding that work.
+This repository proves the statement exactly as it is written in formal-conjectures, so that its
+`research open` tag can be updated.
+
+The proof here was written with AI assistance (Claude) and is checked by the Lean kernel.
